@@ -6,6 +6,8 @@
 
 > Save **movie clips** (MKV) **with zero quality loss**: video, audio and subtitle packets are copied byte for byte, and the result is **verified packet by packet** after writing. Made to be used before [EternalDub](https://github.com/EternalTools/EternalDub). Also saves **MP4**: lossless (video copied) or **ready for phone editing** (H.264, frame-exact cut, HDR converted, verified).
 
+**⬇️ The easiest way:** download **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, open it and click **Install** on EternalCut. It takes care of FFmpeg and updates, with no Python needed. If Windows warns you, click **More info ▸ Run anyway**. [About EternalTools](https://github.com/EternalTools/EternalTools).
+
 🇧🇷 **[Leia em português](README.pt-BR.md)** · The interface is available in English and Portuguese (**Options**).
 
 ---
@@ -40,7 +42,7 @@ Existing "lossless" cutters (such as LosslessCut) also copy without re-encoding.
 
 ## Requirements
 
-FFmpeg 6 or newer (`ffmpeg` and `ffprobe`, the same as EternalDub: in PATH — `winget install Gyan.FFmpeg` — or next to `EternalCut.exe`). To run from source: Python 3.10+, `numpy`, `PySide6` (`Iniciar_EternalCut.bat` installs them).
+FFmpeg 6 or newer, which EternalTools installs for you (`ffmpeg` and `ffprobe`, the same as EternalDub: in PATH — `winget install Gyan.FFmpeg` — or next to `EternalCut.exe`). To run from source: Python 3.10+, `numpy`, `PySide6` (`Iniciar_EternalCut.bat` installs them).
 
 ## How it works
 

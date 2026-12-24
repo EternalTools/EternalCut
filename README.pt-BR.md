@@ -6,6 +6,8 @@
 
 > Salve **trechos de filmes** (MKV) **sem perder nenhuma qualidade**: os pacotes de vídeo, áudio e legenda são copiados byte a byte, e o resultado é **conferido pacote por pacote** depois de gravar. Feito para usar antes do [EternalDub](https://github.com/EternalTools/EternalDub). Também salva em **MP4**: sem perda (vídeo copiado) ou **pronto para editar no celular** (H.264, corte no quadro exato, HDR convertido, conferido).
 
+**⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no EternalCut. Ele cuida do FFmpeg e das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
+
 🇺🇸 **[Read in English](README.md)**
 
 **Idioma:** português ou inglês, em **Opções**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).
@@ -55,13 +57,17 @@ Cortadores "sem perda" que já existem (como o LosslessCut) também copiam sem r
 
 ## Instalação
 
-**Opção A: programa independente (sem precisar de Python)**
-1. Na página de **Releases**, baixe o `EternalCut-Windows-pasta.zip` (ou o `-um-arquivo.zip`).
+**Opção A: pelo EternalTools (o mais fácil)**
+1. Baixe e abra o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**.
+2. Clique em **Instalar** no EternalCut.
+
+**Opção B: programa independente (sem precisar de Python)**
+1. Na página de **Releases**, baixe o `EternalCut-Windows-pasta.zip`.
 2. Extraia e dê dois cliques em **`EternalCut.exe`**.
 
 > O programa não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira vez: **Mais informações ▸ Executar assim mesmo**.
 
-**Opção B: código-fonte (precisa de Python)**
+**Opção C: código-fonte (precisa de Python)**
 1. **Code ▸ Download ZIP** nesta página e extraia numa pasta nova.
 2. Dê dois cliques em **`Iniciar_EternalCut.bat`**.
 
