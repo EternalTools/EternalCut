@@ -10,6 +10,19 @@
 
 🇧🇷 **[Leia em português](README.pt-BR.md)** · The interface is available in English and Portuguese (**Options**).
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/en/demo.gif" alt="EternalCut saves the Moon scene without re-encoding" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/en/trecho.png"><img src="docs/en/trecho.png" alt="The chosen clip" title="The chosen clip" width="380"></a>
+  <a href="docs/en/salvo.png"><img src="docs/en/salvo.png" alt="Saved and verified" title="Saved and verified" width="380"></a>
+</p>
+
+<sub>In the pictures: <i>A Trip to the Moon</i> (Georges Méliès, 1902), Brazilian music recorded between 1902 and 1914 (Internet Archive) and LibriVox narrations, all in the public domain.</sub>
+<!-- /imagens -->
+
 ---
 
 ## Why?

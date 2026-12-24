@@ -10,6 +10,19 @@
 
 🇺🇸 **[Read in English](README.md)**
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/demo.gif" alt="O EternalCut separa a cena da Lua sem recodificar" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/trecho.png"><img src="docs/trecho.png" alt="O trecho escolhido" title="O trecho escolhido" width="380"></a>
+  <a href="docs/salvo.png"><img src="docs/salvo.png" alt="Salvo e conferido" title="Salvo e conferido" width="380"></a>
+</p>
+
+<sub>Nas imagens: <i>Viagem à Lua</i> (Georges Méliès, 1902), música brasileira gravada entre 1902 e 1914 (Internet Archive) e narrações do LibriVox, tudo em domínio público.</sub>
+<!-- /imagens -->
+
 **Idioma:** português ou inglês, em **Opções**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).
 
 ---
